@@ -53,47 +53,6 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
-## ◈ Who Am I
-
-<table>
-<tr>
-<td width="55%">
-
-```typescript
-const renin = {
-  name      : "Renin Rocky",
-  location  : "Kerala, India 🇮🇳",
-  degree    : "BTech — Robotics & Mechatronics",
-
-  currentlyBuilding: [
-    "AI Drawing Analyzer",
-    "Intelligent CRM Platform",
-    "AI Predictive Maintenance",
-    "Network Toolkit Suite",
-  ],
-
-  research: {
-    papers  : 4,
-    patents : 3,
-    domains : ["Computer Vision", "Automation", "AI/ML"],
-  },
-
-  passions: ["Robotics", "DevOps", "Deep Learning"],
-  coffee  : "Essential ☕",
-};
-```
-
-</td>
-<td width="45%" align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
 ## ◈ Impact at a Glance
 
 <div align="center">
@@ -125,29 +84,6 @@ const renin = {
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
-## ◈ Research & Intellectual Property
-
-<div align="center">
-
-<table>
-<tr>
-  <td align="center" width="230">
-    <img src="https://img.shields.io/badge/4-Research%20Papers-7c3aed?style=for-the-badge&logo=researchgate&logoColor=white&labelColor=0d1117"/>
-  </td>
-  <td align="center" width="230">
-    <img src="https://img.shields.io/badge/3-Patents%20Filed-a855f7?style=for-the-badge&logo=patentsview&logoColor=white&labelColor=0d1117"/>
-  </td>
-  <td align="center" width="230">
-    <img src="https://img.shields.io/badge/Domains-AI%20%C2%B7%20Robotics%20%C2%B7%20CV-6366f1?style=for-the-badge&logo=academia&logoColor=white&labelColor=0d1117"/>
-  </td>
-</tr>
-</table>
-
-</div>
-
-<br/>
 
 > 🔬 Research spans **Computer Vision**, **Intelligent Automation**, and **Human-Robot Interaction** — bridging theoretical ML with real industrial deployments. Patents cover novel mechanisms in robotic control and AI-assisted sensing systems.
 
@@ -208,29 +144,6 @@ const renin = {
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
-## ◈ Skill Proficiency
-
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=python,tensorflow,pytorch,docker,aws,linux,cpp,nodejs,react,git,opencv,kubernetes,arduino,raspberrypi,mongodb,postgres&perline=8&theme=dark)
-
-</div>
-
-<br/>
-
-| Domain | Skills | Level |
-|---|---|---|
-| 🧠 Machine Learning | TensorFlow · PyTorch · scikit-learn | `████████████░░` 85% |
-| 👁️ Computer Vision | OpenCV · Image Processing | `█████████████░` 90% |
-| 🐍 Python | Data Science · Automation · APIs | `██████████████` 95% |
-| ☁️ Cloud & DevOps | AWS · Docker · Kubernetes | `███████████░░░` 78% |
-| 🌐 Web Dev | Node.js · React · FastAPI | `██████████░░░░` 72% |
-| 🤖 Robotics | Mechatronics · ROS2 · Control | `████████████░░` 85% |
-| 📡 Networking | Zabbix · Monitoring · Diagnostics | `██████████░░░░` 72% |
-| 🗄️ Databases | PostgreSQL · MongoDB · SQL | `█████████░░░░░` 68% |
-| 🧬 LLMs & RAG | LangChain · HuggingFace · Embeddings | `████████░░░░░░` 60% |
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
 ## ◈ Featured Projects
 
@@ -319,47 +232,6 @@ Unified network monitoring, diagnostics, and alerting suite. Multi-host Zabbix i
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
-## ◈ GitHub Analytics
-
-<div align="center">
-
-<img height="185em" src="https://github-readme-stats.vercel.app/api?username=reninRocky&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&border_color=7c3aed&bg_color=0d1117&title_color=c084fc&icon_color=a78bfa&text_color=e2e8f0&ring_color=7c3aed"/>
-&nbsp;&nbsp;
-<img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reninRocky&layout=compact&theme=midnight-purple&border_color=7c3aed&bg_color=0d1117&title_color=c084fc&text_color=e2e8f0&langs_count=8"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=reninRocky&theme=midnight-purple&border=7c3aed&background=0d1117&stroke=7c3aed&ring=c084fc&fire=ff6e96&currStreakLabel=c084fc&sideLabels=a78bfa&dates=6b7280" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=reninRocky&bg_color=0d1117&color=c084fc&line=7c3aed&point=a78bfa&area_color=7c3aed&area=true&hide_border=false&border_color=7c3aed&custom_title=Contribution%20Activity%20Graph" alt="Activity Graph" width="100%"/>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
-## ◈ Weekly Coding Breakdown
-
-<div align="center">
-
-> Typical weekly language distribution
-
-```text
-Python           ████████████████░░░░   65 %
-JavaScript       ███████░░░░░░░░░░░░░   27 %
-C++              ██░░░░░░░░░░░░░░░░░░    5 %
-SQL              █░░░░░░░░░░░░░░░░░░░    3 %
-```
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
 ## ◈ Journey & Milestones
 
 ```mermaid
@@ -386,41 +258,6 @@ timeline
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
-## ◈ Open Source Philosophy
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                  │
-│   "I build tools that make engineers 10× more effective —       │
-│    because the best technology disappears into the workflow."    │
-│                                                                  │
-│              — Renin Rocky, Kerala 🇮🇳                          │
-│                                                                  │
-└─────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
-## ◈ Currently Exploring
-
-<div align="center">
-
-| 🔭 Topic | 📌 Status | 🎯 Goal |
-|---|---|---|
-| LLMs & RAG Pipelines | 🟣 Actively Exploring | Production-grade AI apps |
-| Kubernetes & Orchestration | 🔵 In Progress | Scale ML deployments |
-| ROS2 & Advanced Robotics | 🟠 Studying | Next-gen robot autonomy |
-| Reinforcement Learning | 🟡 Early Stage | Robotic control policies |
-| Edge AI & TensorRT | 🔵 In Progress | Deploy models on hardware |
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
-
 ## ◈ Dev Setup & Workspace
 
 <div align="center">
@@ -443,32 +280,21 @@ Coffee    : 3-4 cups/day ☕ (non-negotiable)
 
 <div align="center">
 
-<a href="https://linkedin.com/in/yourprofile">
+<a href="https://www.linkedin.com/in/reninfrancyt/">
   <img src="https://img.shields.io/badge/LinkedIn-Renin%20Rocky-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/>
 </a>
 &nbsp;
-<a href="https://yourportfolio.com">
+<a href="https://main--reninfrancy.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-yourportfolio.com-c084fc?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/>
 </a>
 &nbsp;
-<a href="mailto:your@gmail.com">
+<a href="renin.work@gmail.com">
   <img src="https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/>
 </a>
 &nbsp;
 <a href="https://github.com/reninRocky">
   <img src="https://img.shields.io/badge/GitHub-reninRocky-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
 </a>
-
-<br/><br/>
-
-### 📬 I'm open to:
-
-| 🤝 Collaboration | 💼 Freelance | 🔬 Research | 💡 Ideas |
-|---|---|---|---|
-| AI / ML Projects | Automation & CV Apps | Co-authoring Papers | Startup Ideas |
-| Robotics Builds | Full-Stack Dev | Patent Partnerships | Consulting |
-
-</div>
 
 <br/>
 
@@ -478,11 +304,7 @@ Coffee    : 3-4 cups/day ☕ (non-negotiable)
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="divider"/>
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a3d,50:130a2e,100:0a0a0f&height=130&section=footer&animation=fadeIn"/>
-
-<br/>
 
 <img src="https://forthebadge.com/images/badges/built-with-love.svg"/>
 &nbsp;
@@ -490,11 +312,11 @@ Coffee    : 3-4 cups/day ☕ (non-negotiable)
 &nbsp;
 <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg"/>
 
-<br/><br/>
+<br/>
 
 **⭐ Star my repos if you find them useful — it fuels the next build! ⭐**
 
-<br/>
+
 
 *"The best way to predict the future is to build it."*
 
